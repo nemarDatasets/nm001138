@@ -16,12 +16,16 @@ Krystsina Liaukovich, Guzal Khayrullina, Olga Martynova. "Preprocessed EEG recor
 Upstream record: Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups., https://doi.org/10.17632/fttr63xt5k.1 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1016/j.ijpsycho.2024.112475
 
+Participant count: the upstream record text mentions 30, 31 participants (counts as the authors wrote them, possibly per group, experiment or analysis), while the upstream file and folder names carry 61 distinct subject labels. The labels are used as-is; no mapping of labels to participants was added or inferred.
+
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
 - BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
 
+- The upstream record describes these recordings as preprocessed; they are deposited exactly as the upstream files provide them (no processing was added or removed here), so signal values are not raw amplifier output.
+
 ## What was left out
-Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Everything that is not a raw recording: stimulus files, analysis code, other derived data files, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
