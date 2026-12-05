@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Krystsina Liaukovich": {},
+    "Guzal Khayrullina": {},
+    "Olga Martynova": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/fttr63xt5k.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.ijpsycho.2024.112475",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/fttr63xt5k",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001138",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001138",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "16.42 GB (123 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains preprocessed EEG recordings from 61 participants performing an emotional antisaccade task: 31 with obsessive-compulsive disorder (OCD) and 30 healthy controls. Antisaccade onset markers were added to the data. It supports study of event-related potentials and presaccadic activity in response to affective stimuli in OCD. The BIDS version is a signal-identical conversion of the Mendeley Data release.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system during an emotional antisaccade task. Recordings are stored in BrainVision format with antisaccade onset markers, which are also listed in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "obsessive-compulsive disorder"
+    },
+    {
+      "term": "antisaccade task"
+    },
+    {
+      "term": "emotional stimuli"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Obsessive-Compulsive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
+    }
+  ],
+  "source_hash": "d85d5ff501fef235221c172470a33bfbb5dd800c9bfaba2a9b4a3adb07a244a1"
+}
