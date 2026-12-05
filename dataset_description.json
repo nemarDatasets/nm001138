@@ -1,0 +1,27 @@
+{
+  "Name": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Krystsina Liaukovich",
+    "Guzal Khayrullina",
+    "Olga Martynova"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/fttr63xt5k.1",
+      "URL": "https://data.mendeley.com/datasets/fttr63xt5k"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.ijpsycho.2024.112475",
+    "https://data.mendeley.com/datasets/fttr63xt5k",
+    "https://doi.org/10.17632/fttr63xt5k"
+  ],
+  "EthicsApprovals": [
+    "The study was carried out in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans, and the Ethical committee of the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences (IHNA & NPh RAS) approved the research protocols (№1 from 25.02.2021). (https://doi.org/10.1016/j.ijpsycho.2024.112475)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

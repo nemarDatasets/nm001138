@@ -1,0 +1,37 @@
+# Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.. This deposit contains 61 participant(s); 61 EEG recording(s); task(s): controlantisaccademarkers, ocdantisaccademarkers. Source record: https://data.mendeley.com/datasets/fttr63xt5k.
+The EEG dataset consists of preprocessed data recorded in 30 participants without OCD (Antisaccade_control.zip) and in 31 participants with OCD (Antisaccade_OCD.zip). In the data markers of the antisaccade onset were added.
+
+This BIDS dataset contains 61 recordings (61 BrainVision) from 61 subject labels, 23.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Krystsina Liaukovich, Guzal Khayrullina, Olga Martynova. "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.". https://data.mendeley.com/datasets/fttr63xt5k. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups., https://doi.org/10.17632/fttr63xt5k.1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1016/j.ijpsycho.2024.112475
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was carried out in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans, and the Ethical committee of the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences (IHNA & NPh RAS) approved the research protocols (№1 from 25.02.2021). (https://doi.org/10.1016/j.ijpsycho.2024.112475).
+
+## At a glance
+
+- 61 participant(s); 61 EEG recording(s); task(s): controlantisaccademarkers, ocdantisaccademarkers; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
