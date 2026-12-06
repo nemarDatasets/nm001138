@@ -1,62 +1,62 @@
-participant_id
-sub-aa2412
-sub-aap0308
-sub-ams1304
-sub-api0811
-sub-ar1612
-sub-bda1909
-sub-bfn2307
-sub-bi1312
-sub-dnm2012
-sub-eea1805
-sub-eev1802
-sub-eii0809
-sub-gas1102
-sub-ggr2608
-sub-imu2307
-sub-inv2007
-sub-jb1811
-sub-jev0312
-sub-kaa2008
-sub-kdr0908
-sub-kea0510
-sub-kea0909
-sub-kea1413
-sub-kea2304
-sub-kma0904
-sub-kme2604
-sub-kna2112
-sub-kvi15072
-sub-kvm2007
-sub-lan0112
-sub-lko1412
-sub-mae2702
-sub-mdo0907
-sub-mdv1307
-sub-mmi0712
-sub-mmv0911
-sub-mra1312
-sub-mya2312
-sub-nak1602
-sub-nei3009
-sub-oko3108
-sub-omn0904
-sub-ota2412
-sub-pbe3110
-sub-pmi0709
-sub-pss2004
-sub-raa2704
-sub-rav1811
-sub-rk2312
-sub-rvd1702
-sub-saa0112
-sub-sda0909
-sub-sda1008
-sub-siu1612
-sub-sks2111
-sub-sma1409
-sub-snv2608
-sub-ssd0309
-sub-ssn1309
-sub-uas1612
-sub-yoy0309
+participant_id	group
+sub-aa2412	OCD
+sub-aap0308	OCD
+sub-ams1304	OCD
+sub-api0811	OCD
+sub-ar1612	control
+sub-bda1909	control
+sub-bfn2307	OCD
+sub-bi1312	control
+sub-dnm2012	OCD
+sub-eea1805	control
+sub-eev1802	control
+sub-eii0809	control
+sub-gas1102	control
+sub-ggr2608	control
+sub-imu2307	control
+sub-inv2007	OCD
+sub-jb1811	OCD
+sub-jev0312	control
+sub-kaa2008	OCD
+sub-kdr0908	OCD
+sub-kea0510	OCD
+sub-kea0909	control
+sub-kea1413	control
+sub-kea2304	control
+sub-kma0904	control
+sub-kme2604	OCD
+sub-kna2112	OCD
+sub-kvi15072	OCD
+sub-kvm2007	OCD
+sub-lan0112	control
+sub-lko1412	OCD
+sub-mae2702	control
+sub-mdo0907	control
+sub-mdv1307	OCD
+sub-mmi0712	OCD
+sub-mmv0911	OCD
+sub-mra1312	control
+sub-mya2312	OCD
+sub-nak1602	control
+sub-nei3009	OCD
+sub-oko3108	OCD
+sub-omn0904	control
+sub-ota2412	OCD
+sub-pbe3110	OCD
+sub-pmi0709	control
+sub-pss2004	OCD
+sub-raa2704	control
+sub-rav1811	OCD
+sub-rk2312	OCD
+sub-rvd1702	control
+sub-saa0112	control
+sub-sda0909	control
+sub-sda1008	control
+sub-siu1612	OCD
+sub-sks2111	control
+sub-sma1409	OCD
+sub-snv2608	control
+sub-ssd0309	control
+sub-ssn1309	OCD
+sub-uas1612	OCD
+sub-yoy0309	control

@@ -1,5 +1,12 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant label preserved from the upstream Mendeley Data v1 archive filenames."
+  },
+  "group": {
+    "Description": "Diagnostic cohort corresponding to the two upstream archives (Antisaccade_OCD.zip and Antisaccade_control.zip).",
+    "Levels": {
+      "OCD": "Participant diagnosed with obsessive-compulsive disorder (ICD-10 F42; n = 31).",
+      "control": "Healthy volunteer control participant without obsessive-compulsive disorder (n = 30)."
+    }
   }
 }

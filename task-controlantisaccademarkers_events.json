@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the start of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Marker type/description preserved from the upstream BrainVision .vmrk file: UserDefined/Blink marks blink intervals detected on Fp1; Bad Interval/Userdefined marks manually flagged artifact intervals; Stimulus/Start and New Segment/ mark block/segment starts (with anonymised 00000000 timestamp); Stimulus/S* and Stimulus/R* are hardware and Python-inserted EyeLink antisaccade task markers (individual numeric S/R code legend not separately tabulated in the Mendeley Data v1 release)."
+  },
+  "value": {
+    "Description": "Integer marker index generated during BIDS event extraction."
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 500 Hz."
+  }
+}

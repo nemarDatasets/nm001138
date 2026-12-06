@@ -1,7 +1,7 @@
 {
   "Name": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Krystsina Liaukovich",
@@ -11,17 +11,29 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/fttr63xt5k.1",
-      "URL": "https://data.mendeley.com/datasets/fttr63xt5k"
+      "URL": "https://data.mendeley.com/datasets/fttr63xt5k/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.ijpsycho.2024.112475",
-    "https://data.mendeley.com/datasets/fttr63xt5k",
-    "https://doi.org/10.17632/fttr63xt5k"
+    "https://data.mendeley.com/datasets/fttr63xt5k/1",
+    "https://doi.org/10.17632/fttr63xt5k.1"
   ],
   "EthicsApprovals": [
-    "The study was carried out in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans, and the Ethical committee of the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences (IHNA & NPh RAS) approved the research protocols (№1 from 25.02.2021). (https://doi.org/10.1016/j.ijpsycho.2024.112475)"
+    "The study was carried out in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans, and the Ethical committee of the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences (IHNA & NPh RAS) approved the research protocols (№1 from 25.02.2021). Before the study, all participants provided written informed consent."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Mendeley Data v1 dataset (Liaukovich, Khayrullina, & Martynova, 2025, https://doi.org/10.17632/fttr63xt5k.1) and the associated article: Liaukovich, K., Khayrullina, G., & Martynova, O. (2025). Presaccadic brain activity in an emotional antisaccade task in obsessive-compulsive disorder. International Journal of Psychophysiology, 207, 112475 (https://doi.org/10.1016/j.ijpsycho.2024.112475).",
+  "GeneratedBy": [
+    {
+      "Name": "BrainVision Analyzer",
+      "Version": "2.2",
+      "Description": "Upstream EEG preprocessing by the original authors (Liaukovich et al., 2025): interpolation of noisy channels, common average re-referencing, 0.5-30 Hz bandpass filtering (8 dB/octave), 50 Hz notch filtering, ICA removal of eye-movement and blink artifacts, manual clearing of muscle and motion artifacts, and insertion of EyeLink antisaccade onset markers via Python 3.11.7."
+    },
+    {
+      "Name": "NEMAR BIDS packaging",
+      "Description": "BIDS EEG derivative packaging preserving the upstream preprocessed 500 Hz BrainVision recordings and marker tables."
+    }
+  ]
 }

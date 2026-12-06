@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
-  "description": "Preprocessed EEG recordings from an emotional antisaccade task in 61 participants, 31 with obsessive-compulsive disorder (OCD) and 30 healthy controls. Markers of antisaccade onset were added to the data. The BIDS conversion keeps the upstream signal values unchanged and supports studies of affective processing and saccade-related brain activity in OCD.",
+  "description": "Preprocessed BIDS EEG derivative dataset (61 participants: 31 OCD, 30 healthy controls; 500 Hz BrainVision) recorded during an emotional antisaccade task from Liaukovich, Khayrullina, and Martynova (2025, Mendeley Data v1, doi:10.17632/fttr63xt5k.1).",
   "methods_description": "EEG was recorded with Brain Products equipment at a 500 Hz sampling rate during an emotional antisaccade task. Recordings are deposited in preprocessed form with antisaccade onset markers, stored as BrainVision files.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Krystsina Liaukovich": {},
     "Guzal Khayrullina": {},
