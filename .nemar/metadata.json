@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
-  "description": "Preprocessed BIDS EEG derivative dataset (61 participants: 31 OCD, 30 healthy controls; 500 Hz BrainVision) recorded during an emotional antisaccade task from Liaukovich, Khayrullina, and Martynova (2025, Mendeley Data v1, doi:10.17632/fttr63xt5k.1).",
-  "methods_description": "EEG was recorded with Brain Products equipment at a 500 Hz sampling rate during an emotional antisaccade task. Recordings are deposited in preprocessed form with antisaccade onset markers, stored as BrainVision files.",
+  "description": "Preprocessed continuous EEG recordings from 61 participants (31 with obsessive-compulsive disorder and 30 healthy controls) performing an emotional fixation-overlap antisaccade task with neutral and affective IAPS pictures. Signals were recorded from 64 channels at 500 Hz and preprocessed in BrainVision Analyzer, with noisy-channel interpolation, common average reference, 0.5-30 Hz filtering, ICA ocular-artifact removal and manual artifact clearing. The BIDS derivative packages the upstream Mendeley Data release with antisaccade onset markers as event tables.",
+  "methods_description": "EEG was recorded with a 64-channel actiCHamp Plus amplifier and actiCAP snap Ag/AgCl electrodes (10-10 montage, FCz online reference, impedance below 10 kOhm, 0.05-70 Hz hardware filter, 500 Hz sampling). The task comprised 300 trials in 3 blocks with neutral and pleasant/unpleasant IAPS pictures. Preprocessing in BrainVision Analyzer 2.2 included channel interpolation, common average re-referencing, 0.5-30 Hz bandpass and 50 Hz notch filtering, and ICA removal of blinks and eye movements. EyeLink-derived antisaccade onset markers were inserted using Python.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "emotional stimuli"
     },
     {
-      "term": "event-related potentials"
+      "term": "presaccadic activity"
     },
     {
-      "term": "presaccadic activity"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4263e71659a6e03b77fec1e03d8af8d48c7b4e449b173abcb205c8b147970e1c"
+  "source_hash": "da97b9d5e598ddde2c8c9ec6dec30d7996843644acdd218fa37bfa28c506281c"
 }
