@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
-  "description": "Preprocessed continuous EEG recordings from 61 participants (31 with obsessive-compulsive disorder and 30 healthy controls) performing an emotional fixation-overlap antisaccade task with neutral and affective IAPS pictures. Signals were recorded from 64 channels at 500 Hz and preprocessed in BrainVision Analyzer, with noisy-channel interpolation, common average reference, 0.5-30 Hz filtering, ICA ocular-artifact removal and manual artifact clearing. The BIDS derivative packages the upstream Mendeley Data release with antisaccade onset markers as event tables.",
-  "methods_description": "EEG was recorded with a 64-channel actiCHamp Plus amplifier and actiCAP snap Ag/AgCl electrodes (10-10 montage, FCz online reference, impedance below 10 kOhm, 0.05-70 Hz hardware filter, 500 Hz sampling). The task comprised 300 trials in 3 blocks with neutral and pleasant/unpleasant IAPS pictures. Preprocessing in BrainVision Analyzer 2.2 included channel interpolation, common average re-referencing, 0.5-30 Hz bandpass and 50 Hz notch filtering, and ICA removal of blinks and eye movements. EyeLink-derived antisaccade onset markers were inserted using Python.",
+  "description": "A BIDS derivative dataset of preprocessed continuous 64-channel EEG recordings from 61 participants (31 with obsessive-compulsive disorder and 30 healthy controls) performing an emotional fixation-overlap antisaccade task with neutral and affective IAPS pictures. Recordings were cleaned in BrainVision Analyzer (channel interpolation, common average reference, 0.5-30 Hz bandpass, ICA ocular artifact removal) and include inserted antisaccade onset markers. The data support investigation of presaccadic brain activity and event-related potentials in OCD.",
+  "methods_description": "EEG was recorded from 64 Ag/AgCl actiCAP electrodes with an actiCHamp Plus amplifier at 500 Hz (online reference FCz, impedance <10 kΩ, 0.05-70 Hz hardware filter). The task comprised 300 trials in 3 blocks, with neutral, pleasant and unpleasant stimuli and peripheral targets at ±6°. Preprocessing in BrainVision Analyzer 2.2 included noisy-channel interpolation, common average re-referencing, 0.5-30 Hz bandpass, 50 Hz notch, ICA removal of blink and eye-movement artifacts, and manual artifact clearing. EyeLink antisaccade onset latencies were inserted as markers via Python.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,13 +24,13 @@
       "term": "antisaccade task"
     },
     {
+      "term": "event-related potentials"
+    },
+    {
       "term": "emotional stimuli"
     },
     {
       "term": "presaccadic activity"
-    },
-    {
-      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -71,10 +71,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "da97b9d5e598ddde2c8c9ec6dec30d7996843644acdd218fa37bfa28c506281c"
+  "source_hash": "cad7de9d49a5ce2b719cc87b04b7f0d4e1056ae14f0107642d569082bd56a740"
 }
