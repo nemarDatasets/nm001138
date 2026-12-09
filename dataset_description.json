@@ -35,5 +35,6 @@
       "Name": "NEMAR BIDS packaging",
       "Description": "BIDS EEG derivative packaging preserving the upstream preprocessed 500 Hz BrainVision recordings and marker tables."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001138"
 }
