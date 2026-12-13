@@ -1,3 +1,6 @@
+1.0.4 2026-12-13
+  - Update metadata date.
+
 1.0.3 2026-12-06
   - Set DatasetType to 'derivative' and populated GeneratedBy with the upstream BrainVision Analyzer 2.2 / Python 3.11.7 preprocessing pipeline and NEMAR BIDS packaging.
   - Pinned exact Mendeley Data v1 URL (https://data.mendeley.com/datasets/fttr63xt5k/1) and DOI (10.17632/fttr63xt5k.1) across dataset_description.json, README, and LICENSE.
