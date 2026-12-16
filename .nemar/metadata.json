@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Preprocessed EEG recordings during an emotional antisaccade task: A dataset comparing obsessive-compulsive disorder and healthy control groups.",
-  "description": "Preprocessed continuous 64-channel EEG recordings from 61 participants (31 with obsessive-compulsive disorder, 30 healthy controls) performing an emotional fixation-overlap antisaccade task with neutral and IAPS pleasant/unpleasant pictures. The data are a BIDS derivative of the Mendeley Data release, cleaned with interpolation, common average referencing, 0.5-30 Hz filtering, and ICA artifact removal, and they include inserted antisaccade onset markers. The dataset supports study of presaccadic brain activity and affective processing in OCD.",
-  "methods_description": "EEG was recorded at 500 Hz from 64 Ag/AgCl actiCAP electrodes with an actiCHamp Plus amplifier, referenced online to FCz. Preprocessing in BrainVision Analyzer 2.2 included noisy-channel interpolation, common average re-referencing, 0.5-30 Hz bandpass and 50 Hz notch filtering, ICA removal of ocular artifacts, and manual artifact clearing. EyeLink antisaccade onset latencies were inserted as markers using Python.",
+  "description": "A BIDS derivative packaging of preprocessed continuous 64-channel EEG recordings from 61 participants (31 with obsessive-compulsive disorder, 30 healthy controls) performing an emotional fixation-overlap antisaccade task with neutral and affective IAPS stimuli. Recordings were preprocessed upstream with channel interpolation, common average referencing, 0.5-30 Hz bandpass and 50 Hz notch filtering, and ICA-based removal of ocular artifacts. Antisaccade onset markers from eye tracking are included. The data support investigation of presaccadic brain activity and affective processing in OCD.",
+  "methods_description": "EEG was recorded from 64 Ag/AgCl actiCAP snap electrodes (10-10 montage, FCz reference) with an actiCHamp Plus amplifier at 500 Hz (0.05-70 Hz hardware bandpass). Preprocessing was done in BrainVision Analyzer 2.2 (noisy channel interpolation, common average reference, 0.5-30 Hz bandpass, 50 Hz notch, ICA blink/eye-movement removal, manual artifact clearing). EyeLink antisaccade onset latencies were inserted as markers via Python. The task comprised 300 trials across 3 blocks with neutral, pleasant and unpleasant stimuli.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "antisaccade task"
     },
     {
-      "term": "emotional stimuli"
+      "term": "emotional processing"
     },
     {
       "term": "presaccadic activity"
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "72e769f07199dde3ccb2883af5035c7dac352c80b9b60cf5dcaee2b9c22e3066"
+  "source_hash": "5a8219ac3d4cf8d027090c8b05089ff3bba0f590cee8c270742cb68a2ae5366c"
 }
